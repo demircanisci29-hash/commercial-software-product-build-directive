@@ -1,0 +1,1 @@
+{ "files": [], "references": [{ "path": "packages/i18n" }, { "path": "packages/engine" }, { "path": "apps/server" }, { "path": "apps/courier" }, { "path": "apps/web" }, { "path": "e2e" }] }

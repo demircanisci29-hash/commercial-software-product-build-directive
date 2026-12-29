@@ -1,0 +1,46 @@
+# Obelus with automatic HTTPS. Settings come from the file .env. See docs/08-deployment.md.
+x-logging: &logging
+  # Without a limit, the log would fill the disk one day.
+  driver: json-file
+  options: { max-size: 10m, max-file: "5" }
+
+services:
+  obelus:
+    build: .
+    image: obelus
+    restart: unless-stopped
+    logging: *logging
+    env_file: .env
+    environment:
+      PUBLIC_URL: https://${DOMAIN:?Set DOMAIN in .env, for example DOMAIN=obelus.example.com}
+      # Requests arrive through Caddy, which passes on the real address of the visitor.
+      TRUST_PROXY: "true"
+      HOST: 0.0.0.0
+      PORT: "4600"
+      DATA_DIR: /data
+    volumes:
+      - data:/data
+      - ./backups:/backups
+    # The program needs to write to its volumes and nothing else.
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    logging: *logging
+    depends_on: [obelus]
+    ports: ["80:80", "443:443", "443:443/udp"]
+    environment:
+      DOMAIN: ${DOMAIN}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  data:
+  caddy_data:
+  caddy_config:

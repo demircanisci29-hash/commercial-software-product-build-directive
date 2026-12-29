@@ -1,0 +1,5 @@
+# Caddy gets and renews the certificate for the domain by itself.
+{$DOMAIN} {
+	encode zstd gzip
+	reverse_proxy obelus:4600
+}

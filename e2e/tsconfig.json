@@ -1,0 +1,38 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "../node_modules/.cache/tsc/e2e",
+    "rootDir": ".",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "types": [
+      "node"
+    ],
+    "lib": [
+      "ES2023",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "rewriteRelativeImportExtensions": false
+  },
+  "include": [
+    "**/*.ts"
+  ],
+  "references": [
+    {
+      "path": "../packages/i18n"
+    },
+    {
+      "path": "../packages/engine"
+    },
+    {
+      "path": "../packages/shared"
+    },
+    {
+      "path": "../packages/samples"
+    },
+    {
+      "path": "../apps/server"
+    }
+  ]
+}

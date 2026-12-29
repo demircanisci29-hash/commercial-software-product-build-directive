@@ -1,0 +1,15 @@
+{
+  "name": "@obelus/courier",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Watches a folder and sends new invoices to Obelus.",
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "start": "node src/main.ts"
+  },
+  "devDependencies": {
+    "@obelus/shared": "1.1.0",
+    "vite": "8.4.6"
+  }
+}

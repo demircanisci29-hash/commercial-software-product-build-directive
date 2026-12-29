@@ -1,0 +1,15 @@
+node_modules/
+dist/
+data/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+test-results/
+playwright-report/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+# Written by "npm run samples"
+samples/

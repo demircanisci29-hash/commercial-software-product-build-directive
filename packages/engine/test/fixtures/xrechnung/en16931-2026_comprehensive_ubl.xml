@@ -1,0 +1,895 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+  <!-- BT-24 -->
+  <cbc:CustomizationID>urn:cen.eu:en16931:2026</cbc:CustomizationID>
+  <!-- BT-23 -->
+  <cbc:ProfileID>urn:fdc:peppol.eu:2017:poacc:billing:01:1.0</cbc:ProfileID>
+  <!-- BT-1 -->
+  <cbc:ID>1234567</cbc:ID>
+  <!-- BT-2 -->
+  <cbc:IssueDate>2018-04-13</cbc:IssueDate>
+  <!-- BT-166 (additional BT) -->
+  <cbc:IssueTime>14:53:44Z</cbc:IssueTime>
+  <!-- BT-9 -->
+  <cbc:DueDate>2018-04-13</cbc:DueDate>
+  <!-- BT-3 -->
+  <cbc:InvoiceTypeCode>380</cbc:InvoiceTypeCode>
+  <cbc:Note>#AAC#Invoice Note Description</cbc:Note>
+  <cbc:Note>#AAC#Invoice Note Description 2</cbc:Note>
+  <!-- BT-7 -->
+  <cbc:TaxPointDate>2018-04-13</cbc:TaxPointDate>
+  <!-- BT-5 -->
+  <cbc:DocumentCurrencyCode>EUR</cbc:DocumentCurrencyCode>
+  <!-- BT-6 -->
+  <cbc:TaxCurrencyCode>GBP</cbc:TaxCurrencyCode>
+  <!-- BT-19 -->
+  <cbc:AccountingCost>Buchungscode1</cbc:AccountingCost>
+<!--  <cac:BuyerReference> replaced with <cbc:BuyerReference> -->
+  <!-- BG-14 -->
+  <cac:InvoicePeriod>
+    <!-- BT-73 -->
+    <cbc:StartDate>2018-04-13</cbc:StartDate>
+    <!-- BT-74 -->
+    <cbc:EndDate>2018-04-13</cbc:EndDate>
+    <!-- BT-8 [BR-CO-03]-Value added tax point date (BT-7) and Value added tax point date code
+    (BT-8) are mutually exclusive. -->
+    <!--<cbc:DescriptionCode>3</cbc:DescriptionCode>-->
+  </cac:InvoicePeriod>  
+  <cac:BillingReference>
+    <!-- BG-3 -->
+    <cac:InvoiceDocumentReference>
+      <!-- BT-25 -->
+      <cbc:ID>PIR1234567890</cbc:ID>
+      <!-- BT-26 -->
+      <cbc:IssueDate>2018-02-04</cbc:IssueDate>
+      <!-- BT-202 (additional BT) -->
+      <cbc:DocumentTypeCode>83</cbc:DocumentTypeCode>
+    </cac:InvoiceDocumentReference>
+  </cac:BillingReference>
+  <cac:BillingReference>
+    <cac:InvoiceDocumentReference>
+      <cbc:ID>PIR0987654321</cbc:ID>
+      <cbc:IssueDate>2018-03-05</cbc:IssueDate>
+    </cac:InvoiceDocumentReference>
+  </cac:BillingReference>    
+  <cac:OriginatorDocumentReference>
+    <!-- BT-17 -->
+    <cbc:ID>ANG987654321</cbc:ID>
+  </cac:OriginatorDocumentReference>
+  <cac:ContractDocumentReference>
+    <!-- BT-12 -->
+    <cbc:ID>0000000752</cbc:ID>
+  </cac:ContractDocumentReference>
+  <!-- BG-24 -->
+  <cac:AdditionalDocumentReference>
+    <!-- BT-122 -->
+    <cbc:ID>01_15_Anhang_01.pdf</cbc:ID>
+    <cbc:DocumentTypeCode>916</cbc:DocumentTypeCode>
+    <!-- BT-123 -->
+    <cbc:DocumentDescription>Aufschlüsselung der einzelnen Leistungspositionen</cbc:DocumentDescription>
+    <cac:Attachment>
+      <!-- BT-125 -->
+      <cbc:EmbeddedDocumentBinaryObject mimeCode="application/pdf" filename="01_15_Anhang_01.pdf"></cbc:EmbeddedDocumentBinaryObject>
+      <cac:ExternalReference>
+        <!-- BT-124 -->
+        <cbc:URI>https://xeinkauf.de/xrechnung/</cbc:URI>
+      </cac:ExternalReference>
+    </cac:Attachment>
+  </cac:AdditionalDocumentReference>
+  <cac:AdditionalDocumentReference>
+    <cbc:ID>01_15_Anhang_02.pdf</cbc:ID>
+    <cbc:DocumentTypeCode>916</cbc:DocumentTypeCode>
+    <cbc:DocumentDescription>Aufschlüsselung der einzelnen Leistungspositionen</cbc:DocumentDescription>
+    <cac:Attachment>
+      <cbc:EmbeddedDocumentBinaryObject mimeCode="application/pdf" filename="01_15_Anhang_02.pdf"></cbc:EmbeddedDocumentBinaryObject>
+      <cac:ExternalReference>
+        <cbc:URI>https://xeinkauf.de/xrechnung/</cbc:URI>
+      </cac:ExternalReference>
+    </cac:Attachment>
+  </cac:AdditionalDocumentReference>
+  <cac:AdditionalDocumentReference>
+    <!-- BT-18 -->
+    <cbc:ID schemeID="1153">OK987654321</cbc:ID>
+    <cbc:DocumentTypeCode>130</cbc:DocumentTypeCode>
+  </cac:AdditionalDocumentReference>
+  <cac:ProjectReference>
+    <!-- BT-11 -->
+    <cbc:ID>PR12345678</cbc:ID>
+  </cac:ProjectReference>
+  <cac:BuyerAssignedReference>
+    <!-- BT-10-scheme-id (additional element) -->
+    <cbc:BuyerReferenceCode listID="1153">AAA</cbc:BuyerReferenceCode>
+    <!-- BT-10 -->
+    <cbc:BuyerReference>90000000-03083-72</cbc:BuyerReference>
+  </cac:BuyerAssignedReference>
+  <!-- BG-1 -->
+  <cac:Annotation>
+    <!-- BT-21 -->
+    <cbc:SubjectCode>AAI</cbc:SubjectCode>
+    <!-- BT-22 -->
+    <cbc:AnnotationContent>[reason for any correction or assignment note in case the invoice has been factored]</cbc:AnnotationContent>
+  </cac:Annotation>
+  <!-- BG-4 -->
+  <cac:AccountingSupplierParty>
+    <cac:Party>
+      <!-- BT-34 -->
+      <cbc:EndpointID schemeID="EM">rechnungsausgang@test.com</cbc:EndpointID>
+      <cac:PartyIdentification>
+        <!-- BT-29 -->
+        <cbc:ID schemeID="0088">987654321</cbc:ID>
+      </cac:PartyIdentification>
+      <cac:PartyName>
+        <!-- BT-28 -->
+        <cbc:Name>[Seller trading name]</cbc:Name>
+      </cac:PartyName>
+      <!-- BG-5 -->
+      <cac:PostalAddress>
+        <!-- BT-35 -->
+        <cbc:StreetName>[Seller address line 1]</cbc:StreetName>
+        <!-- BT-36 -->
+        <cbc:AdditionalStreetName>[Seller address line 2]</cbc:AdditionalStreetName>
+        <!-- BT-37 -->
+        <cbc:CityName>[Seller city]</cbc:CityName>
+        <!-- BT-38 -->
+        <cbc:PostalZone>12345</cbc:PostalZone>
+        <!-- BT-39 -->
+        <cbc:CountrySubentity>Bayern</cbc:CountrySubentity>
+        <!-- BT-162 -->
+        <cac:AddressLine>
+          <cbc:Line>[Seller address line 3]</cbc:Line>
+        </cac:AddressLine>
+        <cac:Country>
+          <!-- BT-40 -->
+          <cbc:IdentificationCode>DE</cbc:IdentificationCode>
+        </cac:Country>
+      </cac:PostalAddress>
+      <cac:PartyTaxScheme>
+        <!-- BT-31 -->
+        <cbc:CompanyID>ATU123456789</cbc:CompanyID>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:PartyTaxScheme>
+      <cac:PartyTaxScheme>
+        <!-- BT-32 -->
+        <cbc:CompanyID schemeID="0002">123/456/789</cbc:CompanyID>
+        <cac:TaxScheme>
+          <cbc:ID>LOC</cbc:ID>
+        </cac:TaxScheme>
+      </cac:PartyTaxScheme>
+      <cac:PartyLegalEntity>
+        <!-- BT-27 -->
+        <cbc:RegistrationName>[Seller name]</cbc:RegistrationName>
+        <!-- BT-30 -->
+        <cbc:CompanyID schemeID="0088">123456789</cbc:CompanyID>
+        <!-- BT-33 -->
+        <cbc:CompanyLegalForm>Amtsgericht […], Geschäftsführer: […], Sitz der Gesellschaft […], Aufsichtsratvorsitzender: […]</cbc:CompanyLegalForm>
+      </cac:PartyLegalEntity>
+      <!-- BG-6 -->
+      <cac:Contact>
+        <!-- BT-41 -->
+        <cbc:Name>Tim Tester</cbc:Name>
+        <!-- BT-42 -->
+        <cbc:Telephone>012 3456789</cbc:Telephone>
+        <!-- BT-43 -->
+        <cbc:ElectronicMail>tim.tester@test.com</cbc:ElectronicMail>
+      </cac:Contact>
+    </cac:Party>
+  </cac:AccountingSupplierParty>
+  <!-- BG-7 -->
+  <cac:AccountingCustomerParty>
+    <cac:Party>
+      <!-- BT-49 -->
+      <cbc:EndpointID schemeID="EM">rechnungseingang@test.de</cbc:EndpointID>
+      <cac:PartyIdentification>
+        <!-- BT-46 -->
+        <cbc:ID schemeID="0088">138</cbc:ID>
+      </cac:PartyIdentification>
+      <cac:PartyName>
+        <!-- BT-45 -->
+        <cbc:Name>[Buyer name]</cbc:Name>
+      </cac:PartyName>
+      <!-- BG-8 -->
+      <cac:PostalAddress>
+        <!-- BT-50 -->
+        <cbc:StreetName>[Buyer address line 1]</cbc:StreetName>
+        <!-- BT-51 -->
+        <cbc:AdditionalStreetName>[Buyer address line 2]</cbc:AdditionalStreetName>
+        <!-- BT-52 -->
+        <cbc:CityName>[Buyer city]</cbc:CityName>
+        <!-- BT-53 -->
+        <cbc:PostalZone>98765</cbc:PostalZone>
+        <!-- BT-54 -->
+        <cbc:CountrySubentity>Bayern</cbc:CountrySubentity>
+        <cac:AddressLine>
+          <!-- BT-163 -->
+          <cbc:Line>[Buyer address line 3]</cbc:Line>
+        </cac:AddressLine>
+        <cac:Country>
+          <!-- BT-55 -->
+          <cbc:IdentificationCode>DE</cbc:IdentificationCode>
+        </cac:Country>
+      </cac:PostalAddress>
+      <cac:PartyTaxScheme>
+        <!-- BT-48 -->
+        <cbc:CompanyID schemeID="VA">DE12345ABC</cbc:CompanyID>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:PartyTaxScheme>
+      <cac:PartyLegalEntity>
+        <!-- BT-44 -->
+        <cbc:RegistrationName>[Buyer trading name]</cbc:RegistrationName>
+        <!-- BT-47 -->
+        <cbc:CompanyID schemeID="0204">90000000-03083-72</cbc:CompanyID>
+      </cac:PartyLegalEntity>
+      <!-- BG-9 -->
+      <cac:Contact>
+        <!-- BT-56 -->
+        <cbc:Name>Tina Tester</cbc:Name>
+        <!-- BT-57 -->
+        <cbc:Telephone>0800 123456</cbc:Telephone>
+        <!-- BT-58 -->
+        <cbc:ElectronicMail>tester@test.de</cbc:ElectronicMail>
+      </cac:Contact>
+    </cac:Party>
+  </cac:AccountingCustomerParty>
+  <!-- BG-10 -->
+  <cac:PayeeParty>
+    <cac:PartyIdentification>
+      <!-- BT-60 -->
+      <cbc:ID schemeID="0088">74</cbc:ID>
+    </cac:PartyIdentification>
+    <cac:PartyName>
+      <!-- BT-59 -->
+      <cbc:Name>[Payee name]</cbc:Name>
+    </cac:PartyName>
+    <cac:PartyLegalEntity>
+      <!-- BT-61 -->
+      <cbc:CompanyID schemeID="0204">89</cbc:CompanyID>
+    </cac:PartyLegalEntity>
+  </cac:PayeeParty>
+  <!-- BG-11 -->
+  <cac:TaxRepresentativeParty>
+    <cac:PartyName>
+      <!-- BT-62 -->
+      <cbc:Name>[Seller tax representative name]</cbc:Name>
+    </cac:PartyName>
+    <!-- BG-12 -->
+    <cac:PostalAddress>
+      <!-- BT-64 -->
+      <cbc:StreetName>[Seller tax representative address line 1]</cbc:StreetName>
+      <!-- BT-65 -->
+      <cbc:AdditionalStreetName>[Seller tax representative address line 2]</cbc:AdditionalStreetName>
+      <!-- BT-66 -->
+      <cbc:CityName>[Seller tax representative city]</cbc:CityName>
+      <!-- BT-67 -->
+      <cbc:PostalZone>12345</cbc:PostalZone>
+      <!-- BT-68 -->
+      <cbc:CountrySubentity>Bayern</cbc:CountrySubentity>
+      <cac:AddressLine>
+        <!-- BT-164 -->
+        <cbc:Line>[Seller tax representative address line 3]</cbc:Line>
+      </cac:AddressLine>
+      <cac:Country>
+        <!-- BT-69 -->
+        <cbc:IdentificationCode>DE</cbc:IdentificationCode>
+      </cac:Country>
+    </cac:PostalAddress>
+    <cac:PartyTaxScheme>
+      <!-- BT-63 -->
+      <cbc:CompanyID>DE124567</cbc:CompanyID>
+      <cac:TaxScheme>
+        <cbc:ID>VAT</cbc:ID>
+      </cac:TaxScheme>
+    </cac:PartyTaxScheme>
+  </cac:TaxRepresentativeParty>
+  <!-- BG-16 -->
+  <cac:PaymentMeans>
+    <!-- BT-81 BT-82 -->
+    <cbc:PaymentMeansCode name="[Payment means text]">58</cbc:PaymentMeansCode>
+    <!-- BT-83 -->
+    <cbc:PaymentID>Deb. 12345 / Fact. 9876543</cbc:PaymentID>
+    <!-- BG-17 -->
+    <cac:PayeeFinancialAccount>
+      <!-- BT-84 -->
+      <cbc:ID>DE79000000001234567890</cbc:ID>
+      <!-- BT-85 -->
+      <cbc:Name>[Payment account name]</cbc:Name>
+      <cac:FinancialInstitutionBranch>
+        <!-- BT-86 -->
+        <cbc:ID>[BIC]</cbc:ID>
+      </cac:FinancialInstitutionBranch>
+    </cac:PayeeFinancialAccount>
+  </cac:PaymentMeans>
+  <cac:PaymentMeans>
+    <cbc:PaymentMeansCode>58</cbc:PaymentMeansCode>
+    <cbc:PaymentID>Deb. 12345 / Fact. 9876543</cbc:PaymentID>
+    <!-- BG-18 -->
+    <cac:CardAccount>
+      <!-- BT-87 -->
+      <cbc:PrimaryAccountNumberID>6789</cbc:PrimaryAccountNumberID>
+      <!-- BT-88 -->
+      <cbc:HolderName>[Name Cardholder]</cbc:HolderName>
+    </cac:CardAccount>
+    <cac:PayeeFinancialAccount>
+      <cbc:ID>DE03000000003456789012</cbc:ID>
+      <cbc:Name>[Payment account name 2]</cbc:Name>
+      <cac:FinancialInstitutionBranch>
+        <cbc:ID>[BIC]</cbc:ID>
+      </cac:FinancialInstitutionBranch>
+    </cac:PayeeFinancialAccount>
+    <!-- BG-19 -->
+    <cac:PaymentMandate>
+      <!-- BT-89 -->
+      <cbc:ID>[Mandate Reference Identifier]</cbc:ID>
+      <cac:PayerFinancialAccount>
+        <!-- BT-91 -->
+        <cbc:ID>DE16000000002345678901</cbc:ID>
+        <!-- BT-216 (additional BT) -->
+        <cbc:Name>[The name of the payment account, at a payment service provider, from which payment should be made]</cbc:Name>
+        <!-- BT-215 (additional BT)  -->
+        <cac:FinancialInstitutionBranch>
+            <cbc:ID>[BIC]</cbc:ID>
+        </cac:FinancialInstitutionBranch>
+      </cac:PayerFinancialAccount>
+    </cac:PaymentMandate>
+  </cac:PaymentMeans>
+  <!-- BG-33 -->
+  <cac:PaymentTerms>
+    <!-- BT-20 -->
+    <cbc:Note>Beschreibung 1: Bitte überweisen Sie bis zum 13.04.2018 auf das unten aufgeführte Konto.</cbc:Note>
+    <!-- BT-171 (additional BT) -->
+    <cbc:SettlementDiscountPercent>11</cbc:SettlementDiscountPercent>
+    <!-- BT-172 (additional BT) -->
+    <cbc:SettlementDiscountAmount currencyID="EUR">1312.12</cbc:SettlementDiscountAmount>
+    <!-- BT-183 (additional BT) -->
+    <cbc:PenaltyAmount currencyID="EUR">100</cbc:PenaltyAmount>
+    <cac:SettlementPeriod>
+      <!-- BT-170 (additional BT) -->
+      <cbc:EndDate>2018-04-13</cbc:EndDate>
+    </cac:SettlementPeriod>
+    <cac:PenaltyPeriod>
+      <!-- BT-181 (additional BT) -->
+      <cbc:StartDate>2018-04-13</cbc:StartDate>
+    </cac:PenaltyPeriod>
+    <cac:PenaltyInterestRate>
+      <!-- BT-182 (additional BT) -->
+      <cbc:InterestRatePercent>11</cbc:InterestRatePercent>
+    </cac:PenaltyInterestRate>
+  </cac:PaymentTerms>
+  <!-- BG-21 -->
+  <cac:AllowanceCharge>
+    <cbc:ChargeIndicator>true</cbc:ChargeIndicator>
+    <!-- BT-177 -->
+    <cbc:AllowanceChargeReasonCode listID="5153">TOT</cbc:AllowanceChargeReasonCode>
+    <!-- BT-104 -->
+    <cbc:AllowanceChargeReason>Total</cbc:AllowanceChargeReason>
+    <!-- BT-101 -->
+    <cbc:MultiplierFactorNumeric>10</cbc:MultiplierFactorNumeric>
+    <!-- BT-99 -->
+    <cbc:Amount currencyID="EUR">10</cbc:Amount>
+    <!-- BT-100 -->
+    <cbc:BaseAmount currencyID="EUR">100</cbc:BaseAmount>
+    <cac:TaxCategory>
+      <!-- BT-102 -->
+      <cbc:ID>E</cbc:ID>
+      <!-- BT-103 -->
+      <cbc:Percent>0</cbc:Percent>
+      <!-- BT-176 (additional BT) -->
+      <cbc:TaxExemptionReasonCode>VATEX-EU-132-1A</cbc:TaxExemptionReasonCode>
+      <!-- BT-175 (additional BT) -->
+      <cbc:TaxExemptionReason>[VAT exemption reason text]</cbc:TaxExemptionReason>
+      <!-- BT-214 (additional BT) -->
+      <cbc:SupplyTypeCode>goods</cbc:SupplyTypeCode>
+      <cac:TaxScheme>
+        <cbc:ID>VAT</cbc:ID>
+      </cac:TaxScheme>
+    </cac:TaxCategory>
+  </cac:AllowanceCharge>
+  <cac:AllowanceCharge>
+    <cbc:ChargeIndicator>true</cbc:ChargeIndicator>
+    <cbc:AllowanceChargeReasonCode listID="7161">TAC</cbc:AllowanceChargeReasonCode>
+    <cbc:AllowanceChargeReason>Testing 2</cbc:AllowanceChargeReason>
+    <cbc:MultiplierFactorNumeric>10</cbc:MultiplierFactorNumeric>
+    <cbc:Amount currencyID="EUR">10</cbc:Amount>
+    <cbc:BaseAmount currencyID="EUR">100</cbc:BaseAmount>
+    <cac:TaxCategory>
+      <cbc:ID>E</cbc:ID>
+      <cbc:Percent>0</cbc:Percent>
+      <cbc:TaxExemptionReasonCode>VATEX-EU-132-1A</cbc:TaxExemptionReasonCode>      
+      <cbc:TaxExemptionReason>[VAT exemption reason text]</cbc:TaxExemptionReason>
+      <cac:TaxScheme>
+        <cbc:ID>VAT</cbc:ID>
+      </cac:TaxScheme>
+    </cac:TaxCategory>
+  </cac:AllowanceCharge>
+  <!-- BG-20 -->
+  <cac:AllowanceCharge>
+    <cbc:ChargeIndicator>false</cbc:ChargeIndicator>
+    <!-- BT-98 -->
+    <cbc:AllowanceChargeReasonCode>102</cbc:AllowanceChargeReasonCode>
+    <!-- BT-97 -->
+    <cbc:AllowanceChargeReason>Fixed long term</cbc:AllowanceChargeReason>
+    <!-- BT-94 -->
+    <cbc:MultiplierFactorNumeric>10</cbc:MultiplierFactorNumeric>
+    <!-- BT-92 -->
+    <cbc:Amount currencyID="EUR">10</cbc:Amount>
+    <!-- BT-93 -->
+    <cbc:BaseAmount currencyID="EUR">100</cbc:BaseAmount>
+    <cac:TaxCategory>
+      <!-- BT-95 -->
+      <cbc:ID>E</cbc:ID>
+      <!-- BT-96 -->
+      <cbc:Percent>0</cbc:Percent>
+      <!-- BT-174 (additional BT) -->
+      <cbc:TaxExemptionReasonCode>VATEX-EU-132-1A</cbc:TaxExemptionReasonCode>
+      <!-- BT-173 (additional BT) -->
+      <cbc:TaxExemptionReason>[VAT exemption reason text]</cbc:TaxExemptionReason>
+      <!-- BT-213 (additional BT) -->
+      <cbc:SupplyTypeCode>goods</cbc:SupplyTypeCode>
+      <cac:TaxScheme>
+        <cbc:ID>VAT</cbc:ID>
+      </cac:TaxScheme>
+    </cac:TaxCategory>
+  </cac:AllowanceCharge>
+  <cac:AllowanceCharge>
+    <cbc:ChargeIndicator>false</cbc:ChargeIndicator>
+    <cbc:AllowanceChargeReasonCode>102</cbc:AllowanceChargeReasonCode>
+    <cbc:AllowanceChargeReason>Fixed long term 2</cbc:AllowanceChargeReason>
+    <cbc:MultiplierFactorNumeric>10</cbc:MultiplierFactorNumeric>
+    <cbc:Amount currencyID="EUR">10</cbc:Amount>
+    <cbc:BaseAmount currencyID="EUR">100</cbc:BaseAmount>
+    <cac:TaxCategory>
+      <cbc:ID>E</cbc:ID>
+      <cbc:Percent>0</cbc:Percent>
+      <cbc:TaxExemptionReasonCode>VATEX-EU-132-1A</cbc:TaxExemptionReasonCode>     
+      <cbc:TaxExemptionReason>[VAT exemption reason text]</cbc:TaxExemptionReason>
+      <cac:TaxScheme>
+        <cbc:ID>VAT</cbc:ID>
+      </cac:TaxScheme>
+    </cac:TaxCategory>
+  </cac:AllowanceCharge>
+  <cac:TaxExchangeRate>
+    <!-- SourceCurrencyCode and TargetCurrencyCode are mandatory by xsd-->
+    <cbc:SourceCurrencyCode>EUR</cbc:SourceCurrencyCode>
+    <cbc:TargetCurrencyCode>GBP</cbc:TargetCurrencyCode>
+    <!-- BT-167 (additional BT) -->
+    <cbc:CalculationRate>1.0</cbc:CalculationRate>
+  </cac:TaxExchangeRate>
+  <cac:TaxTotal>
+    <!-- BT-110 -->
+    <cbc:TaxAmount currencyID="EUR">1147.13</cbc:TaxAmount>   
+    <!-- BG-23 -->
+    <cac:TaxSubtotal>
+      <!-- BT-116 -->
+      <cbc:TaxableAmount currencyID="EUR">6037.50</cbc:TaxableAmount>
+      <!-- BT-117, BT-184 (additional BT) -->
+      <cbc:TaxAmount currencyID="EUR">1147.13</cbc:TaxAmount>      
+      <cac:TaxCategory>
+        <!-- BT-118 -->
+        <cbc:ID>S</cbc:ID>
+        <!-- BT-119 -->
+        <cbc:Percent>19</cbc:Percent>        
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:TaxCategory>
+    </cac:TaxSubtotal>
+    <cac:TaxSubtotal>
+      <cbc:TaxableAmount currencyID="EUR">4743.75</cbc:TaxableAmount>
+      <cbc:TaxAmount currencyID="EUR">0</cbc:TaxAmount>      
+      <cac:TaxCategory>
+        <cbc:ID>E</cbc:ID>
+        <cbc:Percent>0</cbc:Percent>
+        <!-- BT-121 -->
+        <cbc:TaxExemptionReasonCode>VATEX-EU-132-1A</cbc:TaxExemptionReasonCode>
+        <!-- BT-120 -->
+        <cbc:TaxExemptionReason>[VAT exemption reason text]</cbc:TaxExemptionReason>
+        <!-- BT-210 (additional BT) -->
+        <cbc:SupplyTypeCode>goods</cbc:SupplyTypeCode>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:TaxCategory>
+    </cac:TaxSubtotal>
+    <cac:TaxSubtotal>
+      <cbc:TaxableAmount currencyID="EUR">0</cbc:TaxableAmount>
+      <cbc:TaxAmount currencyID="EUR">0</cbc:TaxAmount>      
+      <cac:TaxCategory>
+        <cbc:ID>E</cbc:ID>
+        <cbc:Percent>0</cbc:Percent>  
+        <cbc:TaxExemptionReasonCode>VATEX-EU-132-1A</cbc:TaxExemptionReasonCode>
+        <cbc:TaxExemptionReason>[VAT exemption reason text]</cbc:TaxExemptionReason>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:TaxCategory>
+    </cac:TaxSubtotal>
+  </cac:TaxTotal>
+  <cac:TaxTotal>
+    <!-- BT-111 -->
+    <cbc:TaxAmount currencyID="GBP">1147.13</cbc:TaxAmount>   
+    <!-- BG-23 -->
+    <cac:TaxSubtotal>
+      <!-- BT-116 -->
+      <cbc:TaxableAmount currencyID="GBP">6037.50</cbc:TaxableAmount>
+      <!-- BT-117, BT-184 (additional BT) -->
+      <cbc:TaxAmount currencyID="GBP">1147.13</cbc:TaxAmount>      
+      <cac:TaxCategory>
+        <!-- BT-118 -->
+        <cbc:ID>S</cbc:ID>
+        <!-- BT-119 -->
+        <cbc:Percent>19</cbc:Percent>        
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:TaxCategory>
+    </cac:TaxSubtotal>
+    <cac:TaxSubtotal>
+      <cbc:TaxableAmount currencyID="GBP">4743.75</cbc:TaxableAmount>
+      <cbc:TaxAmount currencyID="GBP">0</cbc:TaxAmount>      
+      <cac:TaxCategory>
+        <cbc:ID>E</cbc:ID>
+        <cbc:Percent>0</cbc:Percent>
+        <!-- BT-121 -->
+        <cbc:TaxExemptionReasonCode>VATEX-EU-132-1A</cbc:TaxExemptionReasonCode>
+        <!-- BT-120 -->
+        <cbc:TaxExemptionReason>[VAT exemption reason text]</cbc:TaxExemptionReason>
+        <!-- BT-210 (additional BT) -->
+        <cbc:SupplyTypeCode>goods</cbc:SupplyTypeCode>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:TaxCategory>
+    </cac:TaxSubtotal>
+    <cac:TaxSubtotal>
+      <cbc:TaxableAmount currencyID="GBP">0</cbc:TaxableAmount>
+      <cbc:TaxAmount currencyID="GBP">0</cbc:TaxAmount>      
+      <cac:TaxCategory>
+        <cbc:ID>E</cbc:ID>
+        <cbc:Percent>0</cbc:Percent>  
+        <cbc:TaxExemptionReasonCode>VATEX-EU-132-1A</cbc:TaxExemptionReasonCode>
+        <cbc:TaxExemptionReason>[VAT exemption reason text]</cbc:TaxExemptionReason>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:TaxCategory>
+    </cac:TaxSubtotal>
+  </cac:TaxTotal>
+  <!-- BG-22 -->
+  <cac:LegalMonetaryTotal>
+    <!-- BT-106 -->
+    <cbc:LineExtensionAmount currencyID="EUR">10781.25</cbc:LineExtensionAmount>
+    <!-- BT-109 -->
+    <cbc:TaxExclusiveAmount currencyID="EUR">10781.25</cbc:TaxExclusiveAmount>
+    <!-- BT-112 -->
+    <cbc:TaxInclusiveAmount currencyID="EUR">11928.38</cbc:TaxInclusiveAmount>
+    <!-- BT-107 -->
+    <cbc:AllowanceTotalAmount currencyID="EUR">20</cbc:AllowanceTotalAmount>
+    <!-- BT-108 -->
+    <cbc:ChargeTotalAmount currencyID="EUR">20</cbc:ChargeTotalAmount>
+    <!-- BT-113 -->
+    <cbc:PrepaidAmount currencyID="EUR">0</cbc:PrepaidAmount>
+    <!-- BT-114 -->
+    <cbc:PayableRoundingAmount currencyID="EUR">10</cbc:PayableRoundingAmount>
+    <!-- BT-115 -->
+    <cbc:PayableAmount currencyID="EUR">13138.38</cbc:PayableAmount>
+  </cac:LegalMonetaryTotal>
+  <!-- BG-34 -->
+  <cac:CollectionInvoiceLine>
+    <cbc:ID>123</cbc:ID>
+    <!-- BT-179 (additional BT) -->
+    <cbc:TaxInclusiveLineExtensionAmount currencyID="EUR">1200</cbc:TaxInclusiveLineExtensionAmount>
+    <cac:Item>
+      <!-- BT-180 (additional BT) -->
+      <cbc:Description>[Specification of the charge amount]</cbc:Description>
+    </cac:Item>
+  </cac:CollectionInvoiceLine>
+  <!-- BG-25 -->
+  <cac:InvoiceLine>
+    <!-- BT-126 -->
+    <cbc:ID>1</cbc:ID>
+    <!-- BT-127 -->
+    <cbc:Note>Die letzte Lieferung im Rahmen des abgerechneten Abonnements erfolgt in 12/2016 Lieferung erfolgt / erfolgte direkt vom Verlag</cbc:Note>
+    <!-- BT-129 BT-130 -->
+    <cbc:InvoicedQuantity unitCode="XPP">30</cbc:InvoicedQuantity>
+    <!-- BT-131 -->
+    <cbc:LineExtensionAmount currencyID="EUR">4743.75</cbc:LineExtensionAmount>
+    <!-- BT-133 -->
+    <cbc:AccountingCost>Konto 1</cbc:AccountingCost>
+    <!-- BG-26 -->
+    <cac:InvoicePeriod>
+      <!-- BT-134 -->
+      <cbc:StartDate>2018-04-13</cbc:StartDate>
+      <!-- BT-135 -->
+      <cbc:EndDate>2018-04-13</cbc:EndDate>
+    </cac:InvoicePeriod>
+    <cac:OrderLineReference>
+      <!-- BT-132 -->
+      <cbc:LineID>6171175.1</cbc:LineID>
+      <!-- BT-201 (additional BT) -->
+      <cbc:SalesOrderLineID>6171175.1</cbc:SalesOrderLineID>
+      <cac:OrderReference>
+        <!-- BT-188 (additional BT) -->
+        <cbc:ID>1240</cbc:ID>
+        <!-- BT-200 (additional BT) -->
+        <cbc:SalesOrderID>1250</cbc:SalesOrderID>
+      </cac:OrderReference>
+    </cac:OrderLineReference>
+    <cac:DespatchLineReference>
+      <!-- BT-190 (additional BT) -->
+      <cbc:LineID>4</cbc:LineID>
+      <cac:DocumentReference>
+        <!-- BT-189 (additional BT) -->
+        <cbc:ID>1230</cbc:ID>
+      </cac:DocumentReference>
+    </cac:DespatchLineReference>
+    <cac:ReceiptLineReference>
+      <!-- BT-192 (additional BT) -->
+      <cbc:LineID>5</cbc:LineID>
+      <cac:DocumentReference>
+        <!-- BT-191 (additional BT) -->
+        <cbc:ID>1234</cbc:ID>
+      </cac:DocumentReference>
+    </cac:ReceiptLineReference>
+    <!-- BG-39 -->
+    <cac:BillingReference>
+      <cac:InvoiceDocumentReference>
+        <!-- BT-217 (additional BT) -->
+        <cbc:ID>1234560</cbc:ID>
+        <!-- BT-218 (additional BT) -->
+        <cbc:IssueTime>14:53:44Z</cbc:IssueTime>
+        <!-- BT-219 (additional BT)-->
+        <cbc:DocumentTypeCode>381</cbc:DocumentTypeCode>
+      </cac:InvoiceDocumentReference>
+      <cac:BillingReferenceLine>
+        <!-- BT-220 (additional BT) -->
+        <cbc:ID>2</cbc:ID>
+      </cac:BillingReferenceLine>
+    </cac:BillingReference>
+    <cac:DocumentReference>
+      <!-- BT-128 -->
+      <cbc:ID schemeID="ABZ">ANG987654321</cbc:ID>
+      <cbc:DocumentTypeCode>130</cbc:DocumentTypeCode>
+    </cac:DocumentReference>
+    <!-- BG-37 -->
+    <cac:Delivery>
+      <!-- BT-187 (additional BT) -->
+      <cbc:ActualDeliveryDate>2018-04-13</cbc:ActualDeliveryDate>
+      <cac:DeliveryLocation>
+        <!-- BT-186 (additional BT) -->
+        <cbc:ID schemeID="0088">0009</cbc:ID>
+        <!-- BG-38 -->
+        <cac:Address>
+          <!-- BT-203 (additional BT) -->
+          <cbc:StreetName>[Deliver to street]</cbc:StreetName>
+          <!-- BT-204 (additional BT) -->
+          <cbc:AdditionalStreetName>4. OG</cbc:AdditionalStreetName>
+          <!-- BT-206 (additional BT) -->
+          <cbc:CityName>[Deliver to city]</cbc:CityName>
+          <!-- BT-207 (additional BT) -->
+          <cbc:PostalZone>98765</cbc:PostalZone>
+          <!-- BT-208 (additional BT) -->
+          <cbc:CountrySubentity>Bayern</cbc:CountrySubentity>
+          <cac:AddressLine>
+            <!-- BT-205 (additional BT) -->
+            <cbc:Line>More Details</cbc:Line>
+          </cac:AddressLine>
+          <cac:Country>
+            <!-- BT-209 (additional BT) -->
+            <cbc:IdentificationCode>DE</cbc:IdentificationCode>
+          </cac:Country>
+        </cac:Address>
+      </cac:DeliveryLocation>
+      <cac:DeliveryParty>
+        <cac:PartyName>
+          <!-- BT-185 (additional BT) -->
+          <cbc:Name>[The name of the party to which the goods and services are delivered]</cbc:Name>
+        </cac:PartyName>
+      </cac:DeliveryParty>
+      <cac:DeliveryNoteDocumentReference>
+        <!-- BT-198 (additional BT) -->
+        <cbc:ID>123345</cbc:ID>
+      </cac:DeliveryNoteDocumentReference>
+      <cac:DeliveryNoteLineReference>
+        <!-- BT-199 (additional BT) -->
+        <cbc:LineID>3</cbc:LineID>
+      </cac:DeliveryNoteLineReference>
+    </cac:Delivery>
+    <!-- BG-28 -->
+    <cac:AllowanceCharge>
+      <cbc:ChargeIndicator>true</cbc:ChargeIndicator>
+      <!-- BT-145 -->
+      <cbc:AllowanceChargeReasonCode listID="7161">TAC</cbc:AllowanceChargeReasonCode>
+      <!-- BT-144 -->
+      <cbc:AllowanceChargeReason>Testing</cbc:AllowanceChargeReason>
+      <!-- BT-143 -->
+      <cbc:MultiplierFactorNumeric>10</cbc:MultiplierFactorNumeric>
+      <!-- BT-141 -->
+      <cbc:Amount currencyID="EUR">20</cbc:Amount>
+      <!-- BT-142 -->
+      <cbc:BaseAmount currencyID="EUR">200</cbc:BaseAmount>
+    </cac:AllowanceCharge>
+    <cac:AllowanceCharge>
+      <cbc:ChargeIndicator>true</cbc:ChargeIndicator>
+      <!-- BT-145 -->
+      <cbc:AllowanceChargeReasonCode listID="7161">TAC</cbc:AllowanceChargeReasonCode>
+      <cbc:AllowanceChargeReason>Testing 2</cbc:AllowanceChargeReason>
+      <cbc:MultiplierFactorNumeric>10</cbc:MultiplierFactorNumeric>
+      <cbc:Amount currencyID="EUR">20</cbc:Amount>
+      <cbc:BaseAmount currencyID="EUR">200</cbc:BaseAmount>
+    </cac:AllowanceCharge>
+	<cac:AllowanceCharge>
+      <cbc:ChargeIndicator>true</cbc:ChargeIndicator>
+      <!-- BT-193 -->
+      <cbc:AllowanceChargeReasonCode listID="5153">TOT</cbc:AllowanceChargeReasonCode>
+      <cbc:AllowanceChargeReason>Total</cbc:AllowanceChargeReason>
+      <cbc:MultiplierFactorNumeric>0</cbc:MultiplierFactorNumeric>
+      <cbc:Amount currencyID="EUR">0</cbc:Amount>
+      <cbc:BaseAmount currencyID="EUR">0</cbc:BaseAmount>
+    </cac:AllowanceCharge>
+    <!-- BG-27 -->
+    <cac:AllowanceCharge>
+      <cbc:ChargeIndicator>false</cbc:ChargeIndicator>
+      <!-- BT-140 -->
+      <cbc:AllowanceChargeReasonCode>102</cbc:AllowanceChargeReasonCode>
+      <!-- BT-139 -->
+      <cbc:AllowanceChargeReason>Fixed long term</cbc:AllowanceChargeReason>
+      <!-- BT-138 -->
+      <cbc:MultiplierFactorNumeric>10</cbc:MultiplierFactorNumeric>
+      <!-- BT-136 -->
+      <cbc:Amount currencyID="EUR">20</cbc:Amount>
+      <!-- BT-137 -->
+      <cbc:BaseAmount currencyID="EUR">200</cbc:BaseAmount>
+    </cac:AllowanceCharge>
+    <cac:AllowanceCharge>
+      <cbc:ChargeIndicator>false</cbc:ChargeIndicator>
+      <cbc:AllowanceChargeReasonCode>102</cbc:AllowanceChargeReasonCode>
+      <cbc:AllowanceChargeReason>Fixed long term 2</cbc:AllowanceChargeReason>
+      <cbc:MultiplierFactorNumeric>10</cbc:MultiplierFactorNumeric>
+      <cbc:Amount currencyID="EUR">20</cbc:Amount>
+      <cbc:BaseAmount currencyID="EUR">200</cbc:BaseAmount>
+    </cac:AllowanceCharge>
+    <!-- BG-31 -->
+    <cac:Item>
+      <!-- BT-154 -->
+      <cbc:Description>Anforderungsmanagement</cbc:Description>
+      <!-- BT-153 -->
+      <cbc:Name>Beratung</cbc:Name>
+      <cac:BuyersItemIdentification>
+        <!-- BT-156 -->
+        <cbc:ID>5034</cbc:ID>
+      </cac:BuyersItemIdentification>
+      <cac:SellersItemIdentification>
+        <!-- BT-155 -->
+        <cbc:ID>1034</cbc:ID>
+      </cac:SellersItemIdentification>
+      <cac:StandardItemIdentification>
+        <!-- BT-157 -->
+        <cbc:ID schemeID="0088">123456789</cbc:ID>
+      </cac:StandardItemIdentification>
+      <cac:OriginCountry>
+        <!-- BT-159 -->
+        <cbc:IdentificationCode>DE</cbc:IdentificationCode>
+      </cac:OriginCountry>
+      <cac:CommodityClassification>
+        <!-- BT-158 -->
+        <cbc:ItemClassificationCode listID="IB" listVersionID="88">0721-880X</cbc:ItemClassificationCode>
+      </cac:CommodityClassification>
+      <cac:CommodityClassification>
+        <cbc:ItemClassificationCode listID="IB" listVersionID="88">0721-880XYZ</cbc:ItemClassificationCode>
+      </cac:CommodityClassification>
+      <!-- BG-30 -->
+      <cac:ClassifiedTaxCategory>
+        <!-- BT-151 -->
+        <cbc:ID>E</cbc:ID>
+        <!-- BT-152 -->
+        <cbc:Percent>0</cbc:Percent>        
+        <!-- BT-195 (additional BT) -->
+        <cbc:TaxExemptionReasonCode>VATEX-EU-132-1A</cbc:TaxExemptionReasonCode>
+        <!-- BT-194 (additional BT) -->
+        <cbc:TaxExemptionReason>[VAT exemption reason text]</cbc:TaxExemptionReason>
+        <!-- BT-196 (additional BT) -->
+        <cbc:SupplyTypeCode>goods</cbc:SupplyTypeCode>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:ClassifiedTaxCategory>
+      <!-- BG-32 -->
+      <cac:AdditionalItemProperty>
+        <!-- BT-160 -->
+        <cbc:Name>[Description]</cbc:Name>
+        <!-- BT-211 (additional BT)  -->
+        <cbc:NameCode>AAA</cbc:NameCode>
+        <!-- BT-161 is represented with cbc:ValueQuantity -->
+        <!--<cbc:Value>[Value]</cbc:Value>-->
+        <!-- BT-161 BT-212 (additional BT) -->
+        <cbc:ValueQuantity unitCode="XPP">10</cbc:ValueQuantity>
+      </cac:AdditionalItemProperty>
+      <cac:AdditionalItemProperty>
+        <!-- BT-160 -->
+        <cbc:Name>[Description 2]</cbc:Name>
+        <!-- BT-161 -->
+        <cbc:Value>[Value 2]</cbc:Value>
+      </cac:AdditionalItemProperty>
+    </cac:Item>
+    <!-- BG-29 -->
+    <cac:Price>
+      <!-- BT-146 -->
+      <cbc:PriceAmount currencyID="EUR">158.125</cbc:PriceAmount>
+      <!-- BT-149 BT-150 -->
+      <cbc:BaseQuantity unitCode="XPP">1</cbc:BaseQuantity>
+      <cac:AllowanceCharge>
+        <cbc:ChargeIndicator>false</cbc:ChargeIndicator>
+        <!-- BT-147 -->
+        <cbc:Amount currencyID="EUR">10</cbc:Amount>
+        <!-- BT-148 -->
+        <cbc:BaseAmount currencyID="EUR">168.125</cbc:BaseAmount>
+      </cac:AllowanceCharge>
+    </cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>2</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="XPP">42</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">6037.5</cbc:LineExtensionAmount>
+	<!-- BG-37 -->
+    <cac:Delivery>
+      <!-- BT-187 (additional BT) -->
+      <cbc:ActualDeliveryDate>2018-04-13</cbc:ActualDeliveryDate>
+      <cac:DeliveryLocation>
+        <!-- BT-186 (additional BT) -->
+        <cbc:ID schemeID="0088">0009</cbc:ID>
+        <!-- BG-38 -->
+        <cac:Address>
+          <!-- BT-203 (additional BT) -->
+          <cbc:StreetName>[Deliver to street]</cbc:StreetName>
+          <!-- BT-204 (additional BT) -->
+          <cbc:AdditionalStreetName>4. OG</cbc:AdditionalStreetName>
+          <!-- BT-206 (additional BT) -->
+          <cbc:CityName>[Deliver to city]</cbc:CityName>
+          <!-- BT-207 (additional BT) -->
+          <cbc:PostalZone>98765</cbc:PostalZone>
+          <!-- BT-208 (additional BT) -->
+          <cbc:CountrySubentity>Bayern</cbc:CountrySubentity>
+          <cac:AddressLine>
+            <!-- BT-205 (additional BT) -->
+            <cbc:Line>More Details</cbc:Line>
+          </cac:AddressLine>
+          <cac:Country>
+            <!-- BT-209 (additional BT) -->
+            <cbc:IdentificationCode>DE</cbc:IdentificationCode>
+          </cac:Country>
+        </cac:Address>
+      </cac:DeliveryLocation>
+      <cac:DeliveryParty>
+        <cac:PartyName>
+          <!-- BT-185 (additional BT) -->
+          <cbc:Name>[The name of the party to which the goods and services are delivered]</cbc:Name>
+        </cac:PartyName>
+      </cac:DeliveryParty>
+      <cac:DeliveryNoteDocumentReference>
+        <!-- BT-198 (additional BT) -->
+        <cbc:ID>123345</cbc:ID>
+      </cac:DeliveryNoteDocumentReference>
+      <cac:DeliveryNoteLineReference>
+        <!-- BT-199 (additional BT) -->
+        <cbc:LineID>3</cbc:LineID>
+      </cac:DeliveryNoteLineReference>
+    </cac:Delivery>
+    <cac:Item>
+      <cbc:Name>Beratung</cbc:Name>
+      <cac:ClassifiedTaxCategory>
+        <cbc:ID>S</cbc:ID>
+        <cbc:Percent>19</cbc:Percent>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price>
+      <cbc:PriceAmount currencyID="EUR">143.75</cbc:PriceAmount>
+      <cbc:BaseQuantity unitCode="XPP">1</cbc:BaseQuantity>
+    </cac:Price>
+  </cac:InvoiceLine>
+</Invoice>

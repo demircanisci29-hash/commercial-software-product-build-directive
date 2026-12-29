@@ -1,0 +1,46 @@
+{
+  "name": "obelus",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Checks every line of your suppliers' e-invoices and follows each overcharge until the credit note arrives.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build -w @obelus/courier && npm run build -w @obelus/web && npm run build -w @obelus/server",
+    "start": "node apps/server/dist/main.js",
+    "migrate": "node apps/server/src/main.ts migrate",
+    "backup": "node apps/server/src/main.ts backup",
+    "restore": "node apps/server/src/main.ts restore",
+    "secret": "node apps/server/src/main.ts secret",
+    "stripe:setup": "node apps/server/src/main.ts stripe-setup",
+    "samples": "node scripts/samples.mjs",
+    "typecheck": "tsc -b --pretty",
+    "lint": "oxlint --deny-warnings packages apps scripts brand e2e",
+    "test": "vitest run",
+    "test:e2e": "playwright test --config e2e/playwright.config.ts --trace off",
+    "check": "npm run typecheck && npm run lint && npm run test",
+    "corpus": "node scripts/corpus.mjs",
+    "measure": "node scripts/measure.mjs",
+    "load": "node scripts/load.mjs",
+    "texts": "node packages/i18n/tools/update.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^24.19.5",
+    "@types/pngjs": "^6.0.5",
+    "axe-core": "^4.14.1",
+    "jsqr": "^1.4.0",
+    "oxlint": "^1.100.0",
+    "pngjs": "^7.0.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

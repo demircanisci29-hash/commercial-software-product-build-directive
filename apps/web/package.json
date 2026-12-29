@@ -1,0 +1,29 @@
+{
+  "name": "@obelus/web",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@fontsource-variable/besley": "6.0.0",
+    "@fontsource-variable/instrument-sans": "6.0.0",
+    "@obelus/engine": "1.1.0",
+    "@obelus/i18n": "1.1.0",
+    "@obelus/samples": "1.1.0",
+    "@obelus/shared": "1.1.0",
+    "@phosphor-icons/react": "2.1.10",
+    "@tanstack/react-query": "5.109.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "wouter": "3.13.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "vite": "8.4.6"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@obelus/i18n",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "The languages of the program: English in the code, translations as dictionaries.",
+  "exports": {
+    ".": "./src/index.ts",
+    "./de": "./src/dictionaries/de.ts",
+    "./fr": "./src/dictionaries/fr.ts",
+    "./nl": "./src/dictionaries/nl.ts",
+    "./tr": "./src/dictionaries/tr.ts",
+    "./tools/collect": "./tools/collect.ts",
+    "./tools/page": "./tools/page.ts"
+  },
+  "types": "./src/index.ts"
+}
