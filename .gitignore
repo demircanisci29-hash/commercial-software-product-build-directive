@@ -13,3 +13,7 @@ coverage/
 Thumbs.db
 # Written by "npm run samples"
 samples/
+# What the film scripts write, and the speech models they need
+brand/film/out/
+brand/film/models/
+brand/film/__pycache__/

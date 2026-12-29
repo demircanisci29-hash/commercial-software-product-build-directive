@@ -56,6 +56,7 @@ It never guesses: no text recognition and no artificial intelligence. If a numbe
 | [Pricing strategy](docs/09-pricing-strategy.md) | Plans, alternatives, costs |
 | [Release checklist](docs/10-release-checklist.md) | What has to happen before the first customer |
 | [Brand guide](docs/11-brand.md) | Logo, colours, type, voice |
+| [Film](brand/film/README.md) | A two-minute advertisement in Turkish, and how to change it |
 | [Test results](docs/12-test-results.md) | What was tested, what was found, what was not tested |
 | [Progress](docs/PROGRESS.md) | What was built when, and why |
 | [Changes](CHANGELOG.md) | What is new in each version |

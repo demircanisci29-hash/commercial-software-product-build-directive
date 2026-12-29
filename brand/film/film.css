@@ -1,0 +1,46 @@
+:root {
+  --ground: #0c1a16; --deep: #070f0c; --panel: #15241f; --canary: #f3da50; --canary-ink: #242007; --paper: #f5f2e6; --ink: #1b2621; --ink2: #5b6a62;
+  --band: #e5ebdd; --rule: #d3d7c8; --mark: #fae275; --pen: #b3261c; --alarm: #c9301f; --rose: #ff9a84; --mint: #86e6b8; --sky: #a5d5f3; --text: #f2f0e7; --text2: #b4c0b8;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #000; }
+#stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); font-family: 'Instrument Sans Variable', sans-serif; color: var(--text); }
+#cam, .scene, .fill { position: absolute; inset: 0; }
+.scene { overflow: hidden; display: none; }
+#grain { position: absolute; inset: -64px; opacity: 0.055; mix-blend-mode: overlay; pointer-events: none; }
+#vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 46%, transparent 55%, rgb(0 0 0 / 0.27) 100%); pointer-events: none; }
+.d { font-family: 'Besley Variable', serif; font-weight: 800; letter-spacing: -0.035em; line-height: 0.98; white-space: nowrap; }
+.s { font-weight: 560; letter-spacing: -0.015em; line-height: 1.2; }
+.abs { position: absolute; }
+.note { position: absolute; left: 120px; bottom: 34px; font-size: 24px; color: rgb(242 240 231 / 0.62); }
+.yellow { color: var(--canary); }
+
+/* The invoice */
+.inv { position: absolute; width: 900px; height: 1130px; left: 510px; top: -25px; padding: 46px 48px; background: var(--paper); color: var(--ink); border-radius: 5px; box-shadow: 0 2px 4px rgb(0 0 0 / 0.4), 0 50px 120px -30px rgb(0 0 0 / 0.85); font-variant-numeric: tabular-nums lining-nums; }
+.inv header { display: flex; justify-content: space-between; align-items: flex-start; }
+.inv h2 { font: 720 44px/1.1 'Besley Variable'; letter-spacing: -0.02em; }
+.inv .kind { font: 400 40px/1.1 'Besley Variable'; }
+.inv .soft { color: var(--ink2); font-size: 22px; line-height: 1.4; }
+.inv dl { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 0 26px; margin: 24px 0 22px; font-size: 21px; }
+.inv dt { color: var(--ink2); } .inv dd { font-weight: 640; font-size: 23px; }
+.row { position: relative; display: grid; grid-template-columns: 56px 1fr 128px 118px 144px; align-items: center; height: 74px; border-top: 1.5px solid var(--rule); font-size: 25px; }
+.row:nth-of-type(even) { background: var(--band); }
+.row > span { position: relative; z-index: 2; }
+.row .m { height: 100%; border-right: 2px solid #e3a99c; }
+.row .n { padding-left: 16px; font-weight: 620; } .row .n small { font-size: 19px; font-weight: 400; color: var(--ink2); margin-left: 8px; }
+.row .r { text-align: right; } .row .r:last-of-type { padding-right: 12px; font-weight: 620; }
+.row .hl { position: absolute; z-index: 1; inset: 2px 0 2px 56px; background: var(--mark); transform-origin: 0 50%; transform: scaleX(0); }
+.head { height: 46px; font-size: 20px; color: var(--ink2); border: 0; background: none !important; }
+.sum { display: grid; grid-template-columns: 1fr auto; gap: 8px 40px; margin: 22px 12px 0 370px; font-size: 24px; } .sum b { font-size: 31px; padding-top: 8px; border-top: 2.5px solid var(--ink); } .sum span:nth-child(even), .sum b:nth-child(even) { text-align: right; }
+.strike { position: absolute; left: -4px; right: -4px; top: 50%; height: 4px; margin-top: -1px; border-radius: 2px; background: var(--pen); transform-origin: 0 50%; }
+.hand { position: absolute; right: 0; font: italic 560 29px/1 'Besley Variable'; color: var(--pen); white-space: nowrap; }
+.obelus { display: block; }
+
+/* Pieces of the scenes */
+.card { position: absolute; border-radius: 22px; background: var(--paper); color: var(--ink); box-shadow: 0 40px 90px -30px rgb(0 0 0 / 0.7); }
+.mini { position: absolute; width: 190px; height: 238px; padding: 18px 16px; background: var(--paper); border-radius: 4px; box-shadow: 0 16px 36px -12px rgb(0 0 0 / 0.65); color: var(--ink); }
+.mini i { display: block; height: 7px; margin-bottom: 9px; border-radius: 3px; background: #cfd3c4; } .mini i.t { width: 62%; height: 12px; background: var(--ink); margin-bottom: 14px; } .mini i.hot { background: var(--mark); height: 14px; margin: 11px -5px; }
+.window { position: absolute; border-radius: 18px; overflow: hidden; box-shadow: 0 60px 140px -30px rgb(0 0 0 / 0.95), 0 0 0 2px rgb(255 255 255 / 0.1); background: #0c1a16; }
+.window img { display: block; width: 100%; }
+.stamp { position: absolute; padding: 12px 34px 16px; border: 9px solid var(--pen); border-radius: 14px; color: var(--pen); font: 850 92px/1 'Besley Variable'; letter-spacing: 0.01em; }
+pre { font: 500 23px/1.62 ui-monospace, 'DejaVu Sans Mono', monospace; }

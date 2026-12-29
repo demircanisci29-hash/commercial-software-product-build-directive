@@ -97,3 +97,9 @@ Write like a careful bookkeeper who likes the customer: short, exact, friendly, 
 - Letters to suppliers are factual and polite. They never accuse.
 - Never promise a sum. Show the customer their own.
 - No invented numbers, customers or quotes. Ever.
+
+## Film
+
+[`brand/film`](../brand/film/README.md) holds a two-minute advertisement in Turkish, with everything needed to change it. It
+follows the rules above: the companies in it are invented and marked as examples, and it shows a calculation instead of a
+promise.

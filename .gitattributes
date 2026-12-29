@@ -3,3 +3,5 @@
 *.png binary
 *.woff2 binary
 *.xlsx binary
+*.mp4 binary
+*.flac binary

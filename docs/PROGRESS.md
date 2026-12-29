@@ -75,6 +75,12 @@ that reading the code had shown, both about paths with backslashes, and it found
 **Many people at once.** The new load test found one real problem: password checks used all threads, so files of the website had
 to queue behind them. Now one thread stays free.
 
+**Film.** A two-minute advertisement in Turkish with voice, music and effects, drawn and calculated by code: see
+[`brand/film`](../brand/film/README.md). The invoice in it was checked by the real app. It announces 100 TL a month and no
+free version; the app and the website do not say so yet.
+
+**Picture in the Turkish guide.** Shows an obviously invented company now. The name before sounded like a real one.
+
 ## Decisions worth remembering
 
 | Decision | Reason |

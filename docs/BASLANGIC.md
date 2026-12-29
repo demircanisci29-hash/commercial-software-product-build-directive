@@ -38,9 +38,9 @@ PowerShell `running scripts is disabled on this system` derse `npm` yerine `npm.
 
 ## Türk faturaları
 
-![Anlaşılan fiyatın üzerinde kesilmiş iki satır işaretli, doğru fiyatlar kırmızı kalemle yanında](images/invoice-tr.png)
+![Anlaşılan fiyatın üzerinde kesilmiş bir satır işaretli, doğru fiyat kırmızı kalemle altında](images/invoice-tr.png)
 
-Bu örnekteki şirketler uydurmadır. Sarı satırlar anlaşılan fiyatın üzerinde; doğru fiyat ve tutar kırmızıyla yazılır.
+Bu örnekteki şirketler uydurmadır. Sarı satır anlaşılan fiyatın üzerinde; doğru fiyat ve tutar kırmızıyla yazılır.
 
 - Türkiye'de iadeyi alıcı keser. Kestiğiniz **iade faturasını** yükleyin; Obelus onu ilgili talebin karşılığı olarak önerir.
   Bunun için şirket ayarlarına vergi numaranızı yazın.
